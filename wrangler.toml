@@ -3,3 +3,8 @@ main = "worker-vless.js"
 compatibility_date = "2024-11-27"
 workers_dev = true
 # deploy
+[observability]
+enabled = true
+[observability.logs]
+enabled = true
+invocation_logs = true
