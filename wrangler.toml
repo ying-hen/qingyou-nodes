@@ -1,0 +1,4 @@
+name = "qingyou"
+main = "worker-vless.js"
+compatibility_date = "2024-11-27"
+workers_dev = true
